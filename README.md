@@ -1,35 +1,40 @@
 # Fibonacci Assignment
 
-This is a small Python project that implements a Fibonacci sequence generator and related utilities.
+This is a small Python project that implements a Fibonacci sequence generator and related utilities. The repository also includes a corrected `factorial` implementation and small pytest test suite used in course exercises.
+
+Repository
+- GitHub: https://github.com/SYTiffany/QTMassignment06
 
 Contents
-- `fib.py`: contains the Fibonacci sequence functions (list generator, generator version, and nth value).
-- `tests/`: unit tests for the functions (pytest-compatible).
+- `factorial.py`: corrected factorial implementation with input validation.
+- `tests/`: pytest unit tests for `factorial.py`.
+- `data_analysis/analysis.py`: placeholder for analysis scripts.
 - `.gitignore`: common Python ignores.
 
 Usage
-1. Install dependencies (if any):
+1. (Optional) Create and activate a virtual environment and install test dependencies:
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -U pip
+pip install -r requirements.txt  # if you add one (pytest is used for tests)
+```
 
-2. Run the module or import the functions:
+2. Run the example functions or import them in Python:
 
-   ```python
-   from fib import fibonacci, fibonacci_gen, fibonacci_nth
+```python
+from factorial import factorial
 
-   print(fibonacci(8))        # -> [0, 1, 1, 2, 3, 5, 8, 13]
-   print(list(fibonacci_gen(5)))
-   print(fibonacci_nth(7))    # -> 13
-   ```
+print(factorial(5))  # -> 120
+```
 
 Testing
 
-Run tests with pytest:
+Run tests with pytest from the project root:
 
 ```bash
-pytest
+PYTHONPATH=. pytest -q
 ```
 
 License
